@@ -1,0 +1,15 @@
+{
+    "Hips": "hips",
+    "Spine": "spine",
+    "Chest": "chest",
+    "LeftShoulder": "shoulder.L",
+    "LeftArm": "upper_arm.L",
+    "LeftForeArm": "forearm.L",
+    "RightShoulder": "shoulder.R",
+    "RightArm": "upper_arm.R",
+    "RightForeArm": "forearm.R",
+    "LeftUpLeg": "thigh.L",
+    "LeftLeg": "shin.L",
+    "RightUpLeg": "thigh.R",
+    "RightLeg": "shin.R"
+}
